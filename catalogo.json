@@ -4,7 +4,7 @@
         "title": "Relaxamento Básico",
         "duration": 10,
         "category": "guided",
-        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "audioUrl": "https://freesound.org/people/josefpres/sounds/819388/",
         "isPremium": false,
         "description": "Introdução ao relaxamento profundo para iniciantes",
         "imageUrl": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg"
@@ -629,4 +629,5 @@
         "description": "Prática zen para mestres da meditação",
         "imageUrl": "https://images.pexels.com/photos/3825527/pexels-photo-3825527.jpeg"
     }
+
 ]
