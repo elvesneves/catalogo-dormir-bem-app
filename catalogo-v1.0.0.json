@@ -1,0 +1,633 @@
+[
+    {
+        "id": "guided-1",
+        "title": "Relaxamento Básico",
+        "duration": 10,
+        "category": "guided",
+        "audioUrl": "https://freesound.org/people/josefpres/sounds/819388/",
+        "isPremium": false,
+        "description": "Introdução ao relaxamento profundo para iniciantes",
+        "imageUrl": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg"
+    },
+    {
+        "id": "guided-2",
+        "title": "Respiração Consciente",
+        "duration": 8,
+        "category": "guided",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Aprenda a respirar conscientemente para acalmar a mente",
+        "imageUrl": "https://images.pexels.com/photos/3822647/pexels-photo-3822647.jpeg"
+    },
+    {
+        "id": "guided-3",
+        "title": "Mindfulness Noturno",
+        "duration": 12,
+        "category": "guided",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Pratique mindfulness antes de dormir",
+        "imageUrl": "https://images.pexels.com/photos/3825527/pexels-photo-3825527.jpeg"
+    },
+    {
+        "id": "guided-4",
+        "title": "Body Scan Completo",
+        "duration": 25,
+        "category": "guided",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Relaxamento profundo de todo o corpo, técnica avançada",
+        "imageUrl": "https://images.pexels.com/photos/3822864/pexels-photo-3822864.jpeg"
+    },
+    {
+        "id": "guided-5",
+        "title": "Ansiedade Noturna Pro",
+        "duration": 30,
+        "category": "guided",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Técnicas avançadas para superar ansiedade e insônia",
+        "imageUrl": "https://images.pexels.com/photos/3551055/pexels-photo-3551055.jpeg"
+    },
+    {
+        "id": "guided-6",
+        "title": "Visualização dos Sonhos",
+        "duration": 35,
+        "category": "guided",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Visualizações poderosas para induzir sonhos lúcidos",
+        "imageUrl": "https://images.pexels.com/photos/3280130/pexels-photo-3280130.jpeg"
+    },
+    {
+        "id": "nature-1",
+        "title": "Chuva Leve",
+        "duration": 60,
+        "category": "nature",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/rain-01.wav",
+        "isPremium": false,
+        "description": "Som suave de chuva para relaxamento",
+        "imageUrl": "https://images.pexels.com/photos/459451/pexels-photo-459451.jpeg"
+    },
+    {
+        "id": "nature-2",
+        "title": "Ondas Suaves",
+        "duration": 60,
+        "category": "nature",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/rain-01.wav",
+        "isPremium": false,
+        "description": "Ondas calmas quebrando na praia",
+        "imageUrl": "https://images.pexels.com/photos/189349/pexels-photo-189349.jpeg"
+    },
+    {
+        "id": "nature-3",
+        "title": "Pássaros da Manhã",
+        "duration": 45,
+        "category": "nature",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/rain-01.wav",
+        "isPremium": false,
+        "description": "Canto suave dos pássaros ao amanhecer",
+        "imageUrl": "https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg"
+    },
+    {
+        "id": "nature-4",
+        "title": "Tempestade Distante",
+        "duration": 90,
+        "category": "nature",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/rain-01.wav",
+        "isPremium": true,
+        "description": "Trovões suaves e chuva intensa para sono profundo",
+        "imageUrl": "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg"
+    },
+    {
+        "id": "nature-5",
+        "title": "Floresta Amazônica",
+        "duration": 120,
+        "category": "nature",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/rain-01.wav",
+        "isPremium": true,
+        "description": "Sons imersivos da floresta tropical",
+        "imageUrl": "https://images.pexels.com/photos/957024/pexels-photo-957024.jpeg"
+    },
+    {
+        "id": "nature-6",
+        "title": "Cachoeira Zen",
+        "duration": 90,
+        "category": "nature",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/rain-01.wav",
+        "isPremium": true,
+        "description": "Água corrente em ambiente sereno",
+        "imageUrl": "https://images.pexels.com/photos/1029604/pexels-photo-1029604.jpeg"
+    },
+    {
+        "id": "whitenoise-1",
+        "title": "Ruído Branco Clássico",
+        "duration": 60,
+        "category": "whitenoise",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/beep-07a.wav",
+        "isPremium": false,
+        "description": "Ruído branco puro para mascarar sons externos",
+        "imageUrl": "https://images.pexels.com/photos/1181464/pexels-photo-1181464.jpeg"
+    },
+    {
+        "id": "whitenoise-2",
+        "title": "Ventilador Suave",
+        "duration": 60,
+        "category": "whitenoise",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/beep-07a.wav",
+        "isPremium": false,
+        "description": "Som constante de ventilador para relaxar",
+        "imageUrl": "https://images.pexels.com/photos/1181464/pexels-photo-1181464.jpeg"
+    },
+    {
+        "id": "whitenoise-3",
+        "title": "Ruído Rosa Premium",
+        "duration": 120,
+        "category": "whitenoise",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/beep-07a.wav",
+        "isPremium": true,
+        "description": "Frequências otimizadas para sono profundo",
+        "imageUrl": "https://images.pexels.com/photos/1181464/pexels-photo-1181464.jpeg"
+    },
+    {
+        "id": "whitenoise-4",
+        "title": "Ruído Marrom Terapêutico",
+        "duration": 180,
+        "category": "whitenoise",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/beep-07a.wav",
+        "isPremium": true,
+        "description": "Frequências graves para relaxamento máximo",
+        "imageUrl": "https://images.pexels.com/photos/1181464/pexels-photo-1181464.jpeg"
+    },
+    {
+        "id": "breathing-1",
+        "title": "Respiração 4-7-8",
+        "duration": 8,
+        "category": "breathing",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Técnica simples: inspire 4, segure 7, expire 8",
+        "imageUrl": "https://images.pexels.com/photos/3822647/pexels-photo-3822647.jpeg"
+    },
+    {
+        "id": "breathing-2",
+        "title": "Respiração Quadrada",
+        "duration": 10,
+        "category": "breathing",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Inspire, segure, expire e pause em tempos iguais",
+        "imageUrl": "https://images.pexels.com/photos/3822647/pexels-photo-3822647.jpeg"
+    },
+    {
+        "id": "breathing-3",
+        "title": "Pranayama Avançado",
+        "duration": 20,
+        "category": "breathing",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Técnicas ancestrais de respiração do yoga",
+        "imageUrl": "https://images.pexels.com/photos/3822647/pexels-photo-3822647.jpeg"
+    },
+    {
+        "id": "breathing-4",
+        "title": "Respiração Wim Hof",
+        "duration": 25,
+        "category": "breathing",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Método revolucionário para controle mental",
+        "imageUrl": "https://images.pexels.com/photos/3822647/pexels-photo-3822647.jpeg"
+    },
+    {
+        "id": "stories-1",
+        "title": "O Jardim Secreto",
+        "duration": 15,
+        "category": "stories",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Uma história tranquila sobre um jardim mágico",
+        "imageUrl": "https://images.pexels.com/photos/1656666/pexels-photo-1656666.jpeg"
+    },
+    {
+        "id": "stories-2",
+        "title": "Caminhada na Praia",
+        "duration": 12,
+        "category": "stories",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Uma jornada relaxante pela costa ao pôr do sol",
+        "imageUrl": "https://images.pexels.com/photos/189349/pexels-photo-189349.jpeg"
+    },
+    {
+        "id": "stories-3",
+        "title": "Viagem nas Estrelas",
+        "duration": 35,
+        "category": "stories",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Uma jornada épica pelo cosmos infinito",
+        "imageUrl": "https://images.pexels.com/photos/1252890/pexels-photo-1252890.jpeg"
+    },
+    {
+        "id": "stories-4",
+        "title": "O Castelo dos Sonhos",
+        "duration": 40,
+        "category": "stories",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Aventura mística em um reino encantado",
+        "imageUrl": "https://images.pexels.com/photos/1656666/pexels-photo-1656666.jpeg"
+    },
+    {
+        "id": "stories-5",
+        "title": "A Floresta Encantada",
+        "duration": 45,
+        "category": "stories",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Explore uma floresta mágica cheia de mistérios",
+        "imageUrl": "https://images.pexels.com/photos/957024/pexels-photo-957024.jpeg"
+    },
+    {
+        "id": "music-1",
+        "title": "Piano Suave",
+        "duration": 30,
+        "category": "music",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Melodias suaves de piano para relaxar",
+        "imageUrl": "https://images.pexels.com/photos/1246437/pexels-photo-1246437.jpeg"
+    },
+    {
+        "id": "music-2",
+        "title": "Violão Clássico",
+        "duration": 25,
+        "category": "music",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Acordes suaves de violão clássico",
+        "imageUrl": "https://images.pexels.com/photos/1407322/pexels-photo-1407322.jpeg"
+    },
+    {
+        "id": "music-3",
+        "title": "Orquestra dos Sonhos",
+        "duration": 60,
+        "category": "music",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Composição orquestral exclusiva para sono profundo",
+        "imageUrl": "https://images.pexels.com/photos/1246437/pexels-photo-1246437.jpeg"
+    },
+    {
+        "id": "music-4",
+        "title": "Harpa Celestial",
+        "duration": 50,
+        "category": "music",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Sons angelicais de harpa para transcendência",
+        "imageUrl": "https://images.pexels.com/photos/1407322/pexels-photo-1407322.jpeg"
+    },
+    {
+        "id": "binaural-1",
+        "title": "Delta 2Hz - Sono Profundo",
+        "duration": 30,
+        "category": "binaural",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/beep-07a.wav",
+        "isPremium": false,
+        "description": "Frequência delta para induzir sono profundo",
+        "imageUrl": "https://images.pexels.com/photos/3280130/pexels-photo-3280130.jpeg"
+    },
+    {
+        "id": "binaural-2",
+        "title": "Theta 6Hz - Relaxamento",
+        "duration": 25,
+        "category": "binaural",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/beep-07a.wav",
+        "isPremium": false,
+        "description": "Ondas theta para relaxamento profundo",
+        "imageUrl": "https://images.pexels.com/photos/3280130/pexels-photo-3280130.jpeg"
+    },
+    {
+        "id": "binaural-3",
+        "title": "Combo Delta + Theta",
+        "duration": 60,
+        "category": "binaural",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/beep-07a.wav",
+        "isPremium": true,
+        "description": "Combinação poderosa para sono reparador",
+        "imageUrl": "https://images.pexels.com/photos/3280130/pexels-photo-3280130.jpeg"
+    },
+    {
+        "id": "binaural-4",
+        "title": "Frequência 528Hz - Cura",
+        "duration": 45,
+        "category": "binaural",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/beep-07a.wav",
+        "isPremium": true,
+        "description": "Frequência de amor e cura para regeneração",
+        "imageUrl": "https://images.pexels.com/photos/3280130/pexels-photo-3280130.jpeg"
+    },
+    {
+        "id": "mantras-1",
+        "title": "Om Mani Padme Hum",
+        "duration": 15,
+        "category": "mantras",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Mantra tibetano para paz interior",
+        "imageUrl": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg"
+    },
+    {
+        "id": "mantras-2",
+        "title": "So Hum - Eu Sou",
+        "duration": 12,
+        "category": "mantras",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Mantra de autoconhecimento e presença",
+        "imageUrl": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg"
+    },
+    {
+        "id": "mantras-3",
+        "title": "Gayatri Mantra Completo",
+        "duration": 30,
+        "category": "mantras",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Mantra védico mais poderoso para iluminação",
+        "imageUrl": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg"
+    },
+    {
+        "id": "mantras-4",
+        "title": "Canto Gregoriano",
+        "duration": 40,
+        "category": "mantras",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Cantos sagrados para elevação espiritual",
+        "imageUrl": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg"
+    },
+    {
+        "id": "urban-1",
+        "title": "Café Aconchegante",
+        "duration": 45,
+        "category": "urban",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/rain-01.wav",
+        "isPremium": false,
+        "description": "Ambiente de café com conversas suaves",
+        "imageUrl": "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg"
+    },
+    {
+        "id": "urban-2",
+        "title": "Biblioteca Silenciosa",
+        "duration": 60,
+        "category": "urban",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/rain-01.wav",
+        "isPremium": false,
+        "description": "Ambiente tranquilo de biblioteca",
+        "imageUrl": "https://images.pexels.com/photos/159711/books-bookstore-book-reading-159711.jpeg"
+    },
+    {
+        "id": "urban-3",
+        "title": "Trem Noturno",
+        "duration": 90,
+        "category": "urban",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/rain-01.wav",
+        "isPremium": true,
+        "description": "Viagem relaxante de trem pela noite",
+        "imageUrl": "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg"
+    },
+    {
+        "id": "urban-4",
+        "title": "Lareira Crepitante",
+        "duration": 120,
+        "category": "urban",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/rain-01.wav",
+        "isPremium": true,
+        "description": "Som aconchegante de madeira queimando",
+        "imageUrl": "https://images.pexels.com/photos/1128678/pexels-photo-1128678.jpeg"
+    },
+    {
+        "id": "kids-1",
+        "title": "Respiração do Ursinho",
+        "duration": 8,
+        "category": "kids",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Exercício de respiração divertido para crianças",
+        "imageUrl": "https://images.pexels.com/photos/1648377/pexels-photo-1648377.jpeg"
+    },
+    {
+        "id": "kids-2",
+        "title": "Nuvens Mágicas",
+        "duration": 10,
+        "category": "kids",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Visualização lúdica para acalmar crianças",
+        "imageUrl": "https://images.pexels.com/photos/1648377/pexels-photo-1648377.jpeg"
+    },
+    {
+        "id": "kids-3",
+        "title": "A Aventura do Coelhinho",
+        "duration": 25,
+        "category": "kids",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "História completa para adormecer com aventuras",
+        "imageUrl": "https://images.pexels.com/photos/1648377/pexels-photo-1648377.jpeg"
+    },
+    {
+        "id": "kids-4",
+        "title": "Reino dos Sonhos",
+        "duration": 30,
+        "category": "kids",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Jornada fantástica pelo mundo dos sonhos",
+        "imageUrl": "https://images.pexels.com/photos/1648377/pexels-photo-1648377.jpeg"
+    },
+    {
+        "id": "active-1",
+        "title": "Alongamento Noturno",
+        "duration": 15,
+        "category": "active",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Movimentos suaves para relaxar o corpo",
+        "imageUrl": "https://images.pexels.com/photos/3822647/pexels-photo-3822647.jpeg"
+    },
+    {
+        "id": "active-2",
+        "title": "Yoga Restaurativo",
+        "duration": 20,
+        "category": "active",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Posturas de yoga para preparar o sono",
+        "imageUrl": "https://images.pexels.com/photos/3822647/pexels-photo-3822647.jpeg"
+    },
+    {
+        "id": "active-3",
+        "title": "Tai Chi Lunar",
+        "duration": 35,
+        "category": "active",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Movimentos fluidos inspirados na energia lunar",
+        "imageUrl": "https://images.pexels.com/photos/3822647/pexels-photo-3822647.jpeg"
+    },
+    {
+        "id": "active-4",
+        "title": "Dança Meditativa",
+        "duration": 25,
+        "category": "active",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Movimentos livres para liberar tensões",
+        "imageUrl": "https://images.pexels.com/photos/3822647/pexels-photo-3822647.jpeg"
+    },
+    {
+        "id": "cosmic-1",
+        "title": "Vento Estelar",
+        "duration": 45,
+        "category": "cosmic",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/beep-07a.wav",
+        "isPremium": false,
+        "description": "Sons do espaço sideral para transcendência",
+        "imageUrl": "https://images.pexels.com/photos/1252890/pexels-photo-1252890.jpeg"
+    },
+    {
+        "id": "cosmic-2",
+        "title": "Pulsar Distante",
+        "duration": 60,
+        "category": "cosmic",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/beep-07a.wav",
+        "isPremium": false,
+        "description": "Pulsações rítmicas do cosmos",
+        "imageUrl": "https://images.pexels.com/photos/1252890/pexels-photo-1252890.jpeg"
+    },
+    {
+        "id": "cosmic-3",
+        "title": "Viagem Intergaláctica",
+        "duration": 90,
+        "category": "cosmic",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/beep-07a.wav",
+        "isPremium": true,
+        "description": "Jornada épica através de galáxias distantes",
+        "imageUrl": "https://images.pexels.com/photos/1252890/pexels-photo-1252890.jpeg"
+    },
+    {
+        "id": "cosmic-4",
+        "title": "Buraco Negro Zen",
+        "duration": 75,
+        "category": "cosmic",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/beep-07a.wav",
+        "isPremium": true,
+        "description": "Experiência transcendental no vazio cósmico",
+        "imageUrl": "https://images.pexels.com/photos/1252890/pexels-photo-1252890.jpeg"
+    },
+    {
+        "id": "chakra-1",
+        "title": "Chakra Raiz - Segurança",
+        "duration": 15,
+        "category": "chakras",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Equilibre o primeiro chakra para estabilidade",
+        "imageUrl": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg"
+    },
+    {
+        "id": "chakra-2",
+        "title": "Chakra Coração - Amor",
+        "duration": 18,
+        "category": "chakras",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": false,
+        "description": "Abra o coração para amor incondicional",
+        "imageUrl": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg"
+    },
+    {
+        "id": "chakra-3",
+        "title": "Alinhamento Completo dos 7 Chakras",
+        "duration": 50,
+        "category": "chakras",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Sessão completa para equilibrar todos os chakras",
+        "imageUrl": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg"
+    },
+    {
+        "id": "chakra-4",
+        "title": "Kundalini Awakening",
+        "duration": 60,
+        "category": "chakras",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Despertar da energia kundalini de forma segura",
+        "imageUrl": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg"
+    },
+    {
+        "id": "vintage-1",
+        "title": "Vinil Crepitante",
+        "duration": 60,
+        "category": "vintage",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/beep-07a.wav",
+        "isPremium": false,
+        "description": "Som nostálgico de disco de vinil tocando",
+        "imageUrl": "https://images.pexels.com/photos/1246437/pexels-photo-1246437.jpeg"
+    },
+    {
+        "id": "vintage-2",
+        "title": "Rádio Antigo",
+        "duration": 45,
+        "category": "vintage",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/beep-07a.wav",
+        "isPremium": false,
+        "description": "Estática suave de rádio vintage",
+        "imageUrl": "https://images.pexels.com/photos/1246437/pexels-photo-1246437.jpeg"
+    },
+    {
+        "id": "vintage-3",
+        "title": "Jazz Club dos Anos 40",
+        "duration": 90,
+        "category": "vintage",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/beep-07a.wav",
+        "isPremium": true,
+        "description": "Ambiente completo de jazz club clássico",
+        "imageUrl": "https://images.pexels.com/photos/1246437/pexels-photo-1246437.jpeg"
+    },
+    {
+        "id": "advanced-1",
+        "title": "Vipassana Profunda",
+        "duration": 60,
+        "category": "advanced",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Técnica budista avançada de insight",
+        "imageUrl": "https://images.pexels.com/photos/3825527/pexels-photo-3825527.jpeg"
+    },
+    {
+        "id": "advanced-2",
+        "title": "Samadhi - União Cósmica",
+        "duration": 90,
+        "category": "advanced",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Estado mais elevado de consciência meditativa",
+        "imageUrl": "https://images.pexels.com/photos/3825527/pexels-photo-3825527.jpeg"
+    },
+    {
+        "id": "advanced-3",
+        "title": "Meditação Zen Master",
+        "duration": 120,
+        "category": "advanced",
+        "audioUrl": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav",
+        "isPremium": true,
+        "description": "Prática zen para mestres da meditação",
+        "imageUrl": "https://images.pexels.com/photos/3825527/pexels-photo-3825527.jpeg"
+    }
+
+]
